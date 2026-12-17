@@ -25,9 +25,15 @@
  **************************************************************************************************/
 #pragma once
 
+#include "main.h"
+
 #include <stdint.h>
 #include <stdlib.h>
 #include "cy_result.h"
+
+#define 	CY_UNUSED_PARAMETER		UNUSED
+#define		CY_ASSERT(x)	assert_param(x)
+
 
 #if defined(CY_RTOS_AWARE) || defined(COMPONENT_RTOS_AWARE)
 #include "cyabs_rtos.h"

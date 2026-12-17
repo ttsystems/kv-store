@@ -28,7 +28,7 @@
 #include <stdbool.h>
 
 #include "mtb_kvstore.h"
-#include "cy_utils.h"
+//#include "cy_utils.h"
 
 #define _MTB_KVSTORE_MIN_BUFF_SIZE          (128U)
 #define _MTB_KVSTORE_HEADER_MAGIC           (0xFACEFACEU)
